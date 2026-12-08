@@ -1,5 +1,7 @@
 # Welcome to the PRODIGY_ML_02 Wiki
 
+**Live showcase:** <https://bosaj.github.io/PRODIGY_ML_02/> (README and notebooks rendered on GitHub Pages)
+
 Comprehensive, production-grade documentation for `PRODIGY_ML_02`.
 
 ## 🚀 Navigation
